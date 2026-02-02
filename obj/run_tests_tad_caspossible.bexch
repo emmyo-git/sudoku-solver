@@ -1,0 +1,23 @@
+[GENERATED OBJECT FILE]
+b__run_tests_tad_caspossible.o
+[PROJECT FILES]
+C:\Users\emmyo\Downloads\S1.02_Partie_II\S1.02_Partie_II\sudoku.gpr
+20250114132652 04494274d4eb0dd5b14f831cf7e016b7
+[BOUND OBJECT FILES]
+C:\Users\emmyo\Downloads\S1.02_Partie_II\S1.02_Partie_II\obj\tad_coordonnee.o
+C:\Users\emmyo\Downloads\S1.02_Partie_II\S1.02_Partie_II\obj\tad_caspossible.o
+C:\Users\emmyo\Downloads\S1.02_Partie_II\S1.02_Partie_II\obj\tests.o
+C:\Users\emmyo\Downloads\S1.02_Partie_II\S1.02_Partie_II\obj\tests_TAD_CasPossible.o
+C:\Users\emmyo\Downloads\S1.02_Partie_II\S1.02_Partie_II\obj\run_tests_TAD_CasPossible.o
+[GENERATED SOURCE FILES]
+b__run_tests_tad_caspossible.ads
+b__run_tests_tad_caspossible.adb
+b__run_tests_tad_caspossible.ali
+[RESULTING OPTIONS]
+-LC:\Users\emmyo\Downloads\S1.02_Partie_II\S1.02_Partie_II\obj\
+-LC:\Users\emmyo\Downloads\S1.02_Partie_II\S1.02_Partie_II\obj\
+-LC:/gnat/2020/lib/gcc/x86_64-pc-mingw32/9.3.1/adalib/
+-static
+-static-libgcc
+C:/gnat/2020/lib/gcc/x86_64-pc-mingw32/9.3.1/adalib/libgnat.a
+-Wl,--stack=0x2000000

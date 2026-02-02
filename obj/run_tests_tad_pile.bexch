@@ -1,0 +1,30 @@
+[GENERATED OBJECT FILE]
+b__run_tests_tad_pile.o
+[PROJECT FILES]
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr
+20250114132652 0b1661053e7a44fd6ac647c6c7986a93
+[BOUND OBJECT FILES]
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\tad_coordonnee.o
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\tad_caspossible.o
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\tad_ensemble.o
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\tad_grillesudoku.o
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\affichage.o
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\remplirGrille.o
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\tad_pile.o
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\Pile_CasPossibles.o
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\pile_entier.o
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\resolutions.o
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\tests_tad_pile.o
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\run_tests_TAD_Pile.o
+[GENERATED SOURCE FILES]
+b__run_tests_tad_pile.ads
+b__run_tests_tad_pile.adb
+b__run_tests_tad_pile.ali
+[RESULTING OPTIONS]
+-LC:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\
+-LC:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\
+-LC:/gnat/2021/lib/gcc/x86_64-w64-mingw32/10.3.1/adalib/
+-static
+-static-libgcc
+C:/gnat/2021/lib/gcc/x86_64-w64-mingw32/10.3.1/adalib/libgnat.a
+-Wl,--stack=0x2000000

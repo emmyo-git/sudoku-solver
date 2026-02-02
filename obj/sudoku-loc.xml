@@ -1,0 +1,154 @@
+<?xml version="1.0"?>
+<Locations >
+  <Project >
+    <file_marker current="true" column=" 1" line=" 1" >
+      <vfs_project>C:\Users\emmyo\Desktop\cours\S102KAREGroupeD\S102_KARE_groupeD\sudoku.gpr</vfs_project>
+      <vfs_file>C:\Users\emmyo\Desktop\cours\S102KAREGroupeD\S102_KARE_groupeD\src\resolution\resolutions.adb</vfs_file>
+    </file_marker>
+  </Project>
+  <Project >
+    <vfs_file >C:\Users\User\Downloads\S102_KARE_groupeD\sudoku.gpr</vfs_file>
+    <file_marker current="true" column=" 1" line=" 1">
+      <vfs_project >C:\Users\User\Downloads\S102_KARE_groupeD\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\User\Downloads\S102_KARE_groupeD\src\resolution\resolutions.adb</vfs_file>
+    </file_marker>
+  </Project>
+  <Project >
+    <vfs_file >C:\Users\emmyo\Desktop\cours\temp\S1.02_Partie_II\S102_KARE_groupeD\sudoku.gpr</vfs_file>
+    <file_marker current="true" column=" 1" line=" 1">
+      <vfs_project >C:\Users\emmyo\Desktop\cours\temp\S1.02_Partie_II\S102_KARE_groupeD\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\emmyo\Desktop\cours\temp\S1.02_Partie_II\S102_KARE_groupeD\src\resolution\resolutions.adb</vfs_file>
+    </file_marker>
+  </Project>
+  <Project >
+    <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_file>
+    <file_marker column=" 1" line=" 1">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 30" line=" 177">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 20" line=" 172">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 29" line=" 4">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\tad\TAD_Pile.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\tad\TAD_grillesudoku.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\tad\TAD_Pile.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 29" line=" 4">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 18" line=" 38">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 29" line=" 4">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\tad\TAD_Pile.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 29" line=" 4">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 18" line=" 38">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\tad\TAD_Pile.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\tad\pile_entier.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 29" line=" 4">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 6" line=" 56">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 30" line=" 82">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 29" line=" 4">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\tad\Pile_CasPossibles.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 46" line=" 4">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 30" line=" 82">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 25" line=" 4">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 30" line=" 82">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\resolution\resolutions.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\tad\caspossible.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 11" line=" 18">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\src\tad\caspossible.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\tests\tests_resolution\test_resolution_grille_1.adb</vfs_file>
+    </file_marker>
+    <file_marker current="true" column=" 6" line=" 10">
+      <vfs_project >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr</vfs_project>
+      <vfs_file >C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\tests\tests_resolution\test_resolution_grille_1.adb</vfs_file>
+    </file_marker>
+  </Project>
+</Locations>

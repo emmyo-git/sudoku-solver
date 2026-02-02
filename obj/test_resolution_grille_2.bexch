@@ -1,0 +1,28 @@
+[GENERATED OBJECT FILE]
+b__test_resolution_grille_2.o
+[PROJECT FILES]
+C:\Users\emmyo\Desktop\cours\S102KAREGroupeD\S102_KARE_groupeD\sudoku.gpr
+20250120101112 86e48608d7fffa4b097be9e8ccddcba5
+[BOUND OBJECT FILES]
+C:\Users\emmyo\Desktop\cours\S102KAREGroupeD\S102_KARE_groupeD\obj\tad_coordonnee.o
+C:\Users\emmyo\Desktop\cours\S102KAREGroupeD\S102_KARE_groupeD\obj\tad_caspossible.o
+C:\Users\emmyo\Desktop\cours\S102KAREGroupeD\S102_KARE_groupeD\obj\tad_ensemble.o
+C:\Users\emmyo\Desktop\cours\S102KAREGroupeD\S102_KARE_groupeD\obj\tad_grillesudoku.o
+C:\Users\emmyo\Desktop\cours\S102KAREGroupeD\S102_KARE_groupeD\obj\affichage.o
+C:\Users\emmyo\Desktop\cours\S102KAREGroupeD\S102_KARE_groupeD\obj\remplirGrille.o
+C:\Users\emmyo\Desktop\cours\S102KAREGroupeD\S102_KARE_groupeD\obj\tad_pile.o
+C:\Users\emmyo\Desktop\cours\S102KAREGroupeD\S102_KARE_groupeD\obj\Pile_CasPossibles.o
+C:\Users\emmyo\Desktop\cours\S102KAREGroupeD\S102_KARE_groupeD\obj\resolutions.o
+C:\Users\emmyo\Desktop\cours\S102KAREGroupeD\S102_KARE_groupeD\obj\test_resolution_grille_2.o
+[GENERATED SOURCE FILES]
+b__test_resolution_grille_2.ads
+b__test_resolution_grille_2.adb
+b__test_resolution_grille_2.ali
+[RESULTING OPTIONS]
+-LC:\Users\emmyo\Desktop\cours\S102KAREGroupeD\S102_KARE_groupeD\obj\
+-LC:\Users\emmyo\Desktop\cours\S102KAREGroupeD\S102_KARE_groupeD\obj\
+-LC:/gnat/2020/lib/gcc/x86_64-pc-mingw32/9.3.1/adalib/
+-static
+-static-libgcc
+C:/gnat/2020/lib/gcc/x86_64-pc-mingw32/9.3.1/adalib/libgnat.a
+-Wl,--stack=0x2000000

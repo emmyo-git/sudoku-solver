@@ -1,0 +1,25 @@
+[GENERATED OBJECT FILE]
+b__run_tests_tad_grille.o
+[PROJECT FILES]
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\sudoku.gpr
+20250114070842 a6a60851b52227a39f3c6e372d3225dd
+[BOUND OBJECT FILES]
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\tad_coordonnee.o
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\tad_ensemble.o
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\tad_grillesudoku.o
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\affichage.o
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\tests.o
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\tests_TAD_Grille.o
+C:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\run_tests_TAD_Grille.o
+[GENERATED SOURCE FILES]
+b__run_tests_tad_grille.ads
+b__run_tests_tad_grille.adb
+b__run_tests_tad_grille.ali
+[RESULTING OPTIONS]
+-LC:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\
+-LC:\Users\lucas\Desktop\IUT\S.A.E\S1.02\S1.02 - Partie II\obj\
+-LC:/gnat/2021/lib/gcc/x86_64-w64-mingw32/10.3.1/adalib/
+-static
+-static-libgcc
+C:/gnat/2021/lib/gcc/x86_64-w64-mingw32/10.3.1/adalib/libgnat.a
+-Wl,--stack=0x2000000
