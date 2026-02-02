@@ -7,7 +7,6 @@ Solveur de Sudoku complet développé en **Ada**, reposant sur une architecture 
 
 * [Présentation du projet](#présentation-du-projet)
 * [Fonctionnalités](#fonctionnalités)
-* [Tester le projet](#tester-le-projet)
 * [Architecture du code](#architecture-du-code)
 * [Auteur](#auteur)
 * [Licence](#licence)
